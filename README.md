@@ -1,6 +1,6 @@
 ### Karina Proença
 
-Técnica em Informática · Estudante de Engenharia de Software · Desenvolvedora em formação
+Analista de TI · Estudante de Engenharia de Software · Desenvolvedora em formação
 
 Construo projetos práticos de sistemas, páginas, exercícios de lógica e **automações para tarefas diárias**, enquanto avanço na graduação na Universidade Cruzeiro do Sul e na minha rotina com tecnologia.
 
@@ -13,7 +13,7 @@ No meu portfólio, trabalho principalmente com **JavaScript**, **Node.js**, **My
 - **Front-End:** HTML5, CSS3, JavaScript, TypeScript, React.js
 - **Back-End & Bancos de Dados:** Node.js, C# (.NET), MySQL, DBeaver
 - **Automação & Scripts:** Python, PowerShell, Node.js
-- **Inteligência Artificial:** OpenCode, Claude e Gemini
+- **Inteligência Artificial:** OpenCode, Claude, Gemini e Hermes
 - **Infraestrutura & Ferramentas:** Git & GitHub, Docker, VS Code
 ---
 
